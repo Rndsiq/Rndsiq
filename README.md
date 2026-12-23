@@ -6,9 +6,9 @@
 
 ## Sobre mim
 
-Profissional de Suporte Técnico com experiência em chamados pelo **Zendesk**, acesso remoto e gestão de credenciais. Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, na modalidade EAD.
+Profissional de Suporte Técnico com experiência em chamados pelo **Zendesk**, acesso remoto e gestão de credenciais. Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**.
 
-Busco oportunidade em **Suporte Técnico, Help Desk ou Service Desk**, com o objetivo de evoluir para a área de **Cibersegurança (SOC)**.
+Busco oportunidade em **Suporte Técnico, Help Desk ou Service Desk**.
 
 ---
 
@@ -48,3 +48,6 @@ Busco oportunidade em **Suporte Técnico, Help Desk ou Service Desk**, com o obj
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/ronaldo-siqueira-642856169/
+- Email: ronaaldo.siqueira@gmail.com
+
+
