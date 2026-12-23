@@ -14,12 +14,12 @@ Busco oportunidade em **Suporte Técnico, Help Desk ou Service Desk**, com o obj
 
 ## Experiência
 
--Atendimento e acompanhamento de chamados no Zendesk, com registro, análise e resolução de incidentes
-Suporte remoto a usuários via AnyDesk, TeamViewer e RDP
-Troubleshooting em ambiente Windows
-Troubleshooting de redes: diagnóstico de conectividade, DNS, DHCP, gateway e Wi-Fi com ipconfig, ping, tracert e nslookup
-Administração de credenciais e acessos de usuários
-Atendimento direto a clientes externos e ao Judiciário, traduzindo problemas técnicos em orientações claras
+- Atendimento e acompanhamento de chamados no **Zendesk**, com registro, análise e resolução de incidentes
+- Suporte remoto a usuários via **AnyDesk, TeamViewer e RDP**
+- Troubleshooting em ambiente **Windows**
+- **Troubleshooting de redes**: diagnóstico de conectividade, DNS, DHCP, gateway e Wi-Fi com `ipconfig`, `ping`, `tracert` e `nslookup`
+- Administração de **credenciais e acessos** de usuários
+- Atendimento direto a clientes externos e ao **Judiciário**, traduzindo problemas técnicos em orientações claras
 
 ---
 
