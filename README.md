@@ -1,79 +1,49 @@
-#  Olá, eu sou Ronaldo Siqueira
+# Olá, eu sou Ronaldo Siqueira
 
- **Suporte Técnico | Foco em Cybersecurity (SOC)**
- Estudando: Security+ | AWS | Análise de Logs
-
----
-
-##  Sobre mim
-
-Profissional de **Suporte Técnico** com experiência em troubleshooting, atendimento a usuários e resolução de incidentes.
-
-Atualmente em transição para **Cibersegurança**, com foco em **Security Operations Center (SOC)**, desenvolvendo habilidades práticas em monitoramento, análise e investigação de eventos de segurança.
+**Suporte Técnico | Windows | Redes | Atendimento a Usuários**
 
 ---
 
-##  Habilidades
+## Sobre mim
 
-##  Suporte Técnico
+Profissional de **Suporte Técnico** com experiência em atendimento a usuários, troubleshooting e resolução de incidentes em ambiente Windows.
 
-* Atendimento a usuários e troubleshooting
-* Suporte a sistemas e aplicações
-* Análise e resolução de incidentes
-* Sistemas operacionais: Windows e Linux
-
-##  Cybersecurity (em desenvolvimento)
-
-* Análise de logs e eventos de segurança
-* Monitoramento com SIEM
-* Análise de tráfego de rede
-* Identificação de atividades suspeitas
+Busco oportunidade em **Suporte Técnico, Help Desk ou Service Desk**, atuando com suporte a usuários, sistemas, redes e equipamentos.
 
 ---
 
-##  Projetos
+## Habilidades
 
-##  Análise de Tráfego de Rede
+### Windows e Active Directory
+- Criação de usuários e reset de senhas
+- Permissões de pastas e compartilhamentos
+- GPO básica
+- Event Viewer, Serviços, msconfig e Gerenciador de Tarefas
+- Instalação e atualização de drivers e softwares
+- Suporte a Windows e Linux
 
-* Captura e análise de pacotes
-* Identificação de protocolos (DNS, HTTP, TCP)
-* Investigação de possíveis comportamentos suspeitos
-   *Projeto prático em desenvolvimento*
+### Redes
+- Diagnóstico com `ipconfig`, `ping`, `tracert` e `nslookup`
+- DHCP, DNS, gateway e máscara de sub-rede
+- Wi-Fi 2.4GHz vs 5GHz
+- Teste de conectividade e cabeamento
 
----
-
-##  SIEM Lab
-
-* Coleta e análise de logs
-* Criação de alertas e dashboards
-* Simulação de eventos de segurança
-   *Projeto prático em desenvolvimento*
-
----
-
-##  Automação de Logs com Python
-
-* Scripts para análise de logs
-* Identificação de padrões suspeitos
-* Geração de alertas simples
-   *Projeto prático em desenvolvimento*
+### Suporte a usuários
+- Atendimento a usuários e troubleshooting
+- Suporte a sistemas, Office e aplicações corporativas
+- Instalação de impressora por IP, fila, driver e compartilhamento
+- Análise, registro e resolução de incidentes e chamados
 
 ---
 
-##  Certificações e Estudos
+## Objetivo
 
-*  Em preparação: CompTIA Security+
-*  Estudando: AWS Cloud
-
----
-
-##  Contato
-
-* LinkedIn: https://www.linkedin.com/in/ronaldo-siqueira-642856169/
-* Email: [ronaaldo.siqueira@gmail.com](mailto:ronaaldo.siqueira@gmail.com)
+Atuar em **Suporte Técnico**, aplicando conhecimentos em atendimento a usuários, Windows, redes e resolução de incidentes.
 
 ---
 
-##  Objetivo
+## Contato
 
-Atuar em áreas de **Suporte Técnico ou Cibersegurança**, com foco em evolução para posições em **SOC Analyst**, aplicando conhecimentos em análise, monitoramento e resposta a incidentes.
+- LinkedIn: https://www.linkedin.com/in/ronaldo-siqueira-642856169/
+
+
